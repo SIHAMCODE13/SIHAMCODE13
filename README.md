@@ -45,9 +45,7 @@ My interests lie at the intersection of **Software Engineering, Cloud Computing,
 
 ### 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,c,php,js,sql](https://skillicons.dev/icons?i=java,python,c,php,js,sql)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=java,python,c,php,js,sql](https://skillicons.dev/icons?i=java,python,c,php,js,sql)" /> \</p>
 
 ### 🌐 Web & Mobile Development
 
