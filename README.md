@@ -1,7 +1,7 @@
 # 👋 SIHAM TALBI
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:6A5ACD,50:36BCF7,100:00C9A7&text=SIHAM%20TALBI&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=55&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL%20STACK%20%7C%20CLOUD%20%26%20DEVOPS&descSize=14&descAlignY=75" width="100%"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=SIHAM+TALBI;Software+Engineering+Student;Full+Stack+Developer;Cloud+%26+DevOps+Enthusiast" alt="Typing SVG" />
 </p>
 
 <h3 align="center">
