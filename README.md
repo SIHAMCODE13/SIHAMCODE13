@@ -16,7 +16,7 @@
   <a href="https://github.com/SIHAMCODE13">
     <img src="https://komarev.com/ghpvc/?username=SIHAMCODE13&style=for-the-badge&color=6A5ACD&label=PROFILE+VIEWS"/>
   </a>
-  <img src="https://img.shields.io/github/followers/SIHAMCODE13?style=for-the-badge&logo=github&color=36BCF7&label=FOLLOWERS"/>
+  
   <img src="https://img.shields.io/github/stars/SIHAMCODE13?style=for-the-badge&logo=github&color=yellow&label=STARS"/>
 </p>
 
